@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <title>Staff Container Design</title>
+  <link rel="stylesheet" href="report.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
+    rel="stylesheet">
+</head>
+
+<body>
+   <div class="wrapper">
+    <div class="main123">
+      {{propic}}
+      <div class="pro-details">
+        <h1>{{name}}</h1>
+        <p>{{mobile}}</p>
+        <p>{{email}}</p>
+        <p>{{days}} day status</p>
+      </div>
+    </div>
+    <hr />
+
+    <div class="status-wrapper">
+      <div class="status-item">
+        <div class="status-head">New Franchise</div>
+        <div class="status-content">
+          <div class="status-data">
+            <div class="status-count">
+              <h3>{{newFranchise.count}}</h3>
+              <span>{{newFranchise.percentage}}</span>
+            </div>
+            <div class="subtitle">Users active by the BDO</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="status-item">
+        <div class="status-head">Awaiting Approval</div>
+        <div class="status-content">
+          <div class="status-data">
+            <div class="status-count">
+              <h3>{{awaitingApproval.count}}</h3>
+              <span>{{awaitingApproval.percentage}}</span>
+            </div>
+            <div class="subtitle">Pending users</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="status-item">
+        <div class="status-head">Total Revenue</div>
+        <div class="status-content">
+          <div class="status-data">
+            <div class="status-count">
+              <h3>₹{{totalRevenue.count}}</h3>
+              <span>{{totalRevenue.percentage}}</span>
+            </div>
+            <div class="subtitle">All-time revenue</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="status-item">
+        <div class="status-head">MOM Revenue</div>
+        <div class="status-content">
+          <div class="status-data">
+            <div class="status-count">
+              <h3>₹{{momRevenue.count}}</h3>
+              <span>{{momRevenue.percentage}}</span>
+            </div>
+            <div class="subtitle">Month over Month</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="status-item">
+        <div class="status-head">Renewal</div>
+        <div class="status-content">
+          <div class="status-data">
+            <div class="status-count">
+              <h3>{{renewal.count}}</h3>
+              <span>{{renewal.percentage}}</span>
+            </div>
+            <div class="subtitle">Users renewed</div>
+          </div>
+        </div>
+      </div>
+      <div style="width: 272px;"></div>
+    </div>
+
+    <hr />
+    <table class="custom-table">
+      <thead>
+        <tr>
+          <th>Profile</th>
+          <th>Status</th>
+          <th>Amount</th>
+          <th>Date</th>
+          <th>Remarks</th>
+        </tr>
+      </thead>
+      <tbody>
+        {{transactions}}
+      </tbody>
+    </table>
+  </div>
+<div class="page-border" aria-hidden="true"></div>
+
+</body>
+
+</html>

@@ -1,0 +1,89 @@
+/* .big-calendar {
+  transform: scale(1.4);       
+  transform-origin: top center;
+} */
+
+.react-calendar {
+  border: none;
+  border-radius: 12px;
+
+  font-family: 'Inter', sans-serif;
+  padding: 1rem;
+  width: 100%;
+ 
+}
+
+/* Navigation */
+.react-calendar__navigation {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 0.5rem;
+  font-weight: 600;
+  color: #374151; /* gray-700 */
+}
+
+.react-calendar__navigation button {
+  background: none;
+  border: none;
+  color: #6b7280; /* gray-500 */
+  font-size: 1rem;
+  cursor: pointer;
+}
+
+.react-calendar__navigation button:hover {
+  color: #111827; /* gray-900 */
+}
+
+/* Weekdays row */
+.react-calendar__month-view__weekdays {
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+  text-align: center;
+  font-size: 0.85rem;
+  font-weight: 500;
+  color: #6b7280; /* default color for weekdays */
+  margin-bottom: 0.5rem;
+  background-color: #6b72802d;
+  border-radius: 20px;
+}
+/* Make Sunday header red */
+.react-calendar__month-view__weekdays__weekday:first-child abbr {
+  color: #ef4444; /* red-500 */
+}
+
+.react-calendar__month-view__weekdays__weekday abbr {
+  text-decoration: none;
+}
+
+/* Days */
+.react-calendar__tile {
+  text-align: center;
+  padding: 8px;
+  border-radius: 20px;
+  transition: background 0.2s ease-in-out;
+}
+
+.react-calendar__tile:hover {
+  background: #f3f4f6; /* gray-100 */
+}
+.react-calendar__month-view__days {
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+  row-gap: 0.9rem; /* spacing between rows */
+}
+/* Sundays (weekend) */
+.react-calendar__month-view__days__day--weekend {
+  color: #ef4444; /* red-500 */
+}
+.react-calendar__tile--now {
+  background: transparent !important;
+  font-weight: normal !important;
+}
+
+
+/* Selected day */
+.react-calendar__tile--active {
+  background: #14b8a6 !important; /* teal-500 */
+  color: white;
+  font-weight: bold;
+}

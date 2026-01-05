@@ -1,0 +1,256 @@
+body {
+  font-family: Arial, sans-serif;
+  background: #f5f7fa;
+  display: flex;
+  justify-content: center;
+  padding: 30px;
+}
+
+.icon {
+  width: 16px;
+  height: 16px;
+  stroke: currentColor;
+  stroke-width: 2;
+  fill: none;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  vertical-align: middle;
+  margin-right: 6px;
+}
+
+.verified {
+  color: #16a34a;
+}
+
+.profile-card {
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  width: 800px;
+  overflow: hidden;
+  padding: 30px 20px;
+}
+
+.profile-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px;
+}
+
+.underline {
+  width: 700px;
+  margin-left: 50px;
+  border-bottom: 1px solid #eee;
+
+}
+
+.profile-info {
+  display: flex;
+  align-items: center;
+  gap: 50px;
+  margin-left: 60px;
+}
+
+.profile-pic {
+  position: relative;
+  /* container for positioning */
+  display: inline-block;
+  width: 90px;
+  height: 90px;
+}
+
+.profile-pic img {
+  width: 90px;
+  height: 90px;
+  border-radius: 50%;
+  border: 7px solid #ddd;
+  display: block;
+  object-fit: cover;
+}
+
+/* Verified Badge */
+.profile-pic .verified {
+  position: absolute;
+  top: 7px;
+  /* 👈 moves inside the border */
+  right: -10px;
+  /* 👈 corner placement */
+  width: 22px;
+  height: 22px;
+  fill: #3b82f6;
+  /* blue fill */
+  stroke: white;
+  /* white tick */
+  stroke-width: 2;
+  border-radius: 50%;
+  background: white;
+  /* optional: small white background behind */
+}
+
+
+.profile-name {
+  display: flex;
+  align-items: center;
+  font-size: 20px;
+  font-weight: bold;
+}
+
+.profile-id {
+  width: 100px;
+  height: 18px;
+  padding-left: 10px;
+  padding-top: 5px;
+  background-color: #e3e2e2;
+  border-radius: 20px;
+  font-size: 12px;
+}
+
+.status {
+  background: #22c55e;
+  color: #fff;
+  padding: 2px 8px;
+  font-size: 12px;
+  border-radius: 20px;
+  margin-left: 10px;
+}
+
+.verified {
+  color: #3b82f6;
+  margin-left: 5px;
+}
+
+.export-btn {
+  background: #f3f4f6;
+  border: 1px solid #ddd;
+  padding: 6px 12px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.profile-body {
+  display: flex;
+  gap: 25px;
+  padding: 20px;
+}
+
+.left-box,
+.right-box {
+  flex: 1;
+  justify-items: center;
+}
+
+.bottom-box {
+  justify-items: start;
+  padding: 0px 80px;
+}
+.section{
+  display: flex;
+  flex-direction: column;
+  gap:10px;
+  
+}
+.section h3 {
+  font-size: 16px;
+  margin-bottom: 8px;
+  color: #444;
+}
+
+p {
+  margin: 6px 0;
+  font-size: 14px;
+}
+
+.sub {
+  color: #666;
+  padding-left: 20px;
+}
+
+.dates {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin: 10px 0;
+}
+
+.date-box {
+  background: #f3f4f6;
+  border-radius: 4px;
+  padding: 4px 8px;
+  font-size: 13px;
+  color: #333;
+}
+
+.dates .lucide {
+  width: 14px;
+  height: 14px;
+  margin-right: 6px;
+  vertical-align: middle;
+}
+
+
+.danger {
+  color: #dc2626;
+  font-weight: bold;
+}
+
+.badges{
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: start;
+  align-items: center;
+  gap: 10px;
+}
+
+.badges span {
+  background: #10b981;
+  color: white;
+  padding: 4px 10px;
+  margin: 3px;
+  border-radius: 20px;
+  font-size: 13px;
+  
+}
+
+.with-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  /* space between icon and text */
+  font-size: 14px;
+  background: #f3f4f6;
+  /* light gray background */
+  padding: 2px 8px;
+  border-radius: 6px;
+}
+
+.with-icon svg {
+  width: 16px;
+  height: 16px;
+}
+
+.more {
+  display: block;
+  font-size: 13px;
+  color: #2563eb;
+  margin-top: 6px;
+}
+
+
+.map {
+  width: 90%;
+  height: 200px;
+  border-top: 1px solid #eee;
+  margin-left: 50px;
+  border-radius: 20px;
+  margin: 30px;
+}
+
+.map iframe {
+  width: 100%;
+  height: 99%;
+  border: none;
+  border-radius: 20px;
+
+}
